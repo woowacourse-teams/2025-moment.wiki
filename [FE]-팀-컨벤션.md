@@ -37,7 +37,7 @@
 - **페이지 컴포넌트**: `function` 키워드를 사용하여 선언하고 `export default`를 함께 사용합니다. 컴포넌트명은 파일명과 동일하게 작성하며, `export default` 바로 뒤에 붙입니다.
     
     ```jsx
-    export defualt function HomePage(){
+    export default function HomePage(){
       ...
     } 
     ```
