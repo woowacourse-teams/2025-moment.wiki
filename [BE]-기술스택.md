@@ -1,5 +1,15 @@
 # **프로젝트 기술 스택 (Tech Stack)**
 
+## 🛠️ 기술 스택 한눈에 보기
+
+| 구분 | 기술 |
+| :----------: | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **언어 & 프레임워크** | <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original-wordmark.svg" alt="Java" width="80" height="80"/> &nbsp;&nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/spring/spring-original-wordmark.svg" alt="Spring Boot" width="80" height="80"/> |
+| **데이터베이스** | <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="MySQL" width="80" height="80"/> &nbsp;&nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/h2/h2-original-wordmark.svg" alt="H2" width="80" height="80"/> |
+| **인프라 & CI/CD** | <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="Docker" width="80" height="80"/> &nbsp;&nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/githubactions/githubactions-original.svg" alt="GitHub Actions" width="70" height="70"/> |
+| **빌드 & 문서화** | <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/gradle/gradle-original-wordmark.svg" alt="Gradle" width="80" height="80"/> &nbsp;&nbsp; <img src="https://static-00.iconduck.com/assets.00/swagger-icon-512x512-halz44im.png" alt="Swagger" width="70" height="70"/> |
+| **테스트 & 도구** | <img src="https://junit.org/junit5/assets/img/junit5-logo.png" alt="JUnit 5" width="70" height="70"/> &nbsp;&nbsp; <img src="https://avatars.githubusercontent.com/u/8692543?s=200&v=4" alt="AssertJ" width="70" height="70"/> &nbsp;&nbsp; <img src="https://raw.githubusercontent.com/mockito/mockito.github.io/master/img/logo.png" alt="Mockito" width="70" height="70"/> &nbsp;&nbsp; <img src="https://avatars.githubusercontent.com/u/19363539?s=200&v=4" alt="Rest Assured" width="70" height="70"/> &nbsp;&nbsp; <img src="https://projectlombok.org/img/lombok_logo.png" alt="Lombok" width="100"/> |
+
 ## **1. 언어 및 프레임워크**
 
 ### **Java 21 & Spring Boot 3.5.3**
