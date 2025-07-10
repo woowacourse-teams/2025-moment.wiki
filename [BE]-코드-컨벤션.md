@@ -16,12 +16,9 @@ com.example.project
 └── config
 └── member
 ├── presentation
-
 ├── application
-
 ├── domain
 ├── infrastructure
-
 ├── dto
 │   ├── request
 │   └── response
