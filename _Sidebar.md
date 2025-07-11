@@ -1,6 +1,6 @@
 # Moment
 * [**홈**](https://github.com/woowacourse-teams/2025-moment/wiki)
-* [**프로젝트 설명**](https://github.com/woowacourse-teams/2025-moment/wiki/%5BCOMMON%5D-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%84%A4%EB%AA%85)
+* [**프로젝트 설명**](https://github.com/woowacourse-teams/2025-moment/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%84%A4%EB%AA%85)
 
 # Team
 * [**그라운드룰**](https://github.com/woowacourse-teams/2025-moment/wiki/%5BCOMMON%5D-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C%EB%A3%B0)
