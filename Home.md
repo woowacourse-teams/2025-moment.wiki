@@ -6,7 +6,7 @@
 | --- | --- | --- |
 | [리바이(성은우)](https://github.com/eunwoo-levi) | [상추(이상희)](https://github.com/sanghee01) | [하쿠(이동현)](https://github.com/ha-kuku)|
 
-## :Backend
+## Backend
 
 | ![](https://avatars.githubusercontent.com/u/138676687?v=4) | ![](https://avatars.githubusercontent.com/u/71587293?v=4) | ![](https://avatars.githubusercontent.com/u/110226866?v=4) | ![](https://avatars.githubusercontent.com/u/138849238?v=4) |
 | --- | --- | --- | --- |
