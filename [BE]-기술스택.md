@@ -1,3 +1,5 @@
+## ✨ BE 팀 컨벤션
+
 ## **🛠️ 프로젝트 기술 스택 (Tech Stack)**
 
 ### 기술 스택 한눈에 보기
@@ -10,7 +12,7 @@
 | **빌드 & 문서화** | <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/gradle/gradle-original-wordmark.svg" alt="Gradle" width="80" height="80"/> &nbsp;&nbsp; <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaVpQzS0VGodq1Iqb9VXLKl0V5I6xbYBy_PQ&s" alt="Swagger" width="70" height="70"/> |
 | **테스트 & 도구** | <img src="https://junit.org/junit5/assets/img/junit5-logo.png" alt="JUnit 5" width="70" height="70"/> &nbsp;&nbsp; <img src="https://avatars.githubusercontent.com/u/18898355?s=200&v=4" alt="AssertJ" width="70" height="70"/> &nbsp;&nbsp; <img src="https://raw.githubusercontent.com/mockito/mockito.github.io/master/img/logo.png" alt="Mockito" width="90" height="70"/> &nbsp;&nbsp; <img src="https://miro.medium.com/v2/resize:fit:400/1*OtFSy3VIdAgM78_CIYZ6Mg.png" alt="Rest Assured" width="70" height="70"/> &nbsp;&nbsp; <img src="https://images.velog.io/images/frankle97/post/c80548f1-d9da-4314-b81a-6b9016bb57d6/lombok.png" alt="Lombok" width="100"/> |
 
-### **1. 언어 및 프레임워크**
+### **1️⃣ 언어 및 프레임워크**
 
 #### **Java 21 & Spring Boot 3.5.3**
 
@@ -35,7 +37,7 @@
 
 ---
 
-### **2. 데이터베이스**
+### **2️⃣ 데이터베이스**
 
 #### **운영: MySQL**
 
@@ -52,7 +54,7 @@
 
 ---
 
-### **3. 인프라 및 배포**
+### **3️⃣ 인프라 및 배포**
 
 #### **인프라 환경: Docker**
 
@@ -77,7 +79,7 @@
 
 ---
 
-### **4. 개발 도구 및 라이브러리**
+### **4️⃣ 개발 도구 및 라이브러리**
 
 #### **API 문서화: Swagger**
 
