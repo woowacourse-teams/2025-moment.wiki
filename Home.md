@@ -4,7 +4,7 @@
 
 | https://avatars.githubusercontent.com/u/162898956?v=4 | https://avatars.githubusercontent.com/u/80993302?v=4 | https://avatars.githubusercontent.com/u/168343874?v=4 |
 | --- | --- | --- |
-| [[리바이(성은우)](https://github.com/eunwoo-levi)](https://github.com/eunwoo-levi) | [[상추(이상희)](https://github.com/sanghee01)](https://github.com/sanghee01) | [[하쿠(이동현)](https://github.com/ha-kuku)](https://github.com/ha-kuku) |
+| [리바이(성은우)](https://github.com/eunwoo-levi) | [상추(이상희)](https://github.com/sanghee01) | [하쿠(이동현)](https://github.com/ha-kuku)|
 
 ## :Backend
 
