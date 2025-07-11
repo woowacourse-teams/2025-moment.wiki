@@ -131,8 +131,6 @@ function Example({onToggle: handleToggle, onSelect: handleSelect }) {
         ```
         
 
-`
-
 
 ## 4️⃣ 코드 리뷰 규칙
 
