@@ -1,9 +1,35 @@
+## ✉️ 커밋 컨벤션
+커밋 메시지는 하나의 기능 단위로 커밋하는 것을 목표로 합니다. 코드 리뷰를 효율적으로 진행하고 변경 이력을 명확하게 파악하기 위함입니다.
+
+### 커밋 메세지 타입
+
+```
+feat: 기능 구현
+refactor: 코드 구조 개선, 변수명 변경 등 코드 리팩토링
+fix: 버그 또는 오류 해결
+style: CSS 등 스타일 관련 변경
+test: 테스트 코드 추가 또는 수정
+docs: README.md 등 문서 관련 변경
+chore: 파일 또는 디렉토리 구조 변경, 패키지 설치 등 빌드 시스템이나 외부 도구 관련 작업
+build: CI/CD 관련 변경
+```
+
+### 커밋 주기 및 단위
+
+- 하나의 기능 구현이 완료될 때마다 커밋합니다. 
+- 커밋 단위를 너무 작게 또는 너무 크게 설정하지 않는 것을 권장합니다.
+  - 권장: 사용자에게 제공되는 하나의 기능 흐름이 완료되면 커밋합니다.
+  - 지양: 파일 단위로 너무 세분화된 커밋은 코드 리뷰를 어렵게 만들 수 있습니다. 다만, 명확한 이유가 있는 경우에는 허용됩니다.
+
+### 기타
+코드레빗: 사용할 팀원은 자율적으로 사용합니다. 알아서 유연~하게!
+
 
 ## 📝 **BE 코드 컨벤션**
 
 ### **1. 네이밍 & 구조 컨벤션**
 
-#### **1.1. 패키지 구조** 📦
+#### **1.1. 패키지 구조**
 패키지는 **도메인을 기준**으로 구성하며, 각 도메인 패키지 내부는 계층형 아키텍처를 따릅니다. 공통 로직을 담는 `global` 패키지를 활용하며, `util` 패키지의 위치는 팀의 논의를 통해 결정합니다.
 
 ```plainText
@@ -26,7 +52,7 @@ com.example.project
 └── config
 
 ```
-#### **1.2. 네이밍 규칙** 🔖
+#### **1.2. 네이밍 규칙**
 - **클래스 (Class)**: 명사 형태의 **UpperCamelCase**를 사용합니다. (예: `UserEmail`)
 - **메서드 (Method)**: 동사로 시작하는 **camelCase**를 사용하며, 객체 이름을 중복해서 넣지 않습니다. (예: `line.getLength()` O, `line.getLineLength()` X)
 - **변수 (Variable)**: **camelCase**를 기본으로 합니다. (예: `userEmail`)
@@ -39,7 +65,7 @@ com.example.project
 
 ### **2. 클래스별 컨벤션**
 
-#### **2.1. Controller** 🎮
+#### **2.1. Controller**
 - 클래스명은 `Controller` 접미사로 끝납니다. (예: `MemberController` O, `MemberApiController` X)
 - 반환 타입으로 **`ResponseEntity`**를 사용합니다.
 - Controller와 Service의 기본 메서드 네이밍은 다음 규칙을 따릅니다.
@@ -52,17 +78,17 @@ com.example.project
 | 수정          | `updateXXX`       | `modifyXXX`            |
 | 삭제          | `deleteXXX`       | `removeXXX`            |
 
-#### **2.2. Service** 🛠️
+#### **2.2. Service** 
 - **`get`**: 반드시 존재해야 하는 데이터를 조회할 때 사용하며, 예외가 발생하지 않거나 NPE 가능성이 있습니다. (예: `getUserId()`)
 - **`find`**: 데이터 존재 여부가 불확실할 때 사용하며, `Optional` 또는 `null`을 반환합니다. (예: `findUserById()`)
 - **`read`**: 외부 시스템(DB, File 등)의 데이터를 읽을 때 사용하며, Side Effect가 없습니다. (예: `readFromDB()`)
 
-#### **2.3. Domain & Entity** 💎
+#### **2.3. Domain & Entity** 
 - `equals()`, `hashCode()`, `toString()`을 반드시 재정의합니다.
 - `equals()`는 **id 필드만을 비교**하여 구현합니다.
 - ID의 타입은 **`Long`**을 사용합니다.
 
-#### **2.4. DTO (Data Transfer Object)** ✉️
+#### **2.4. DTO (Data Transfer Object)** 
 - **Request DTO**
     - `Controller`에서 `Service` 계층까지 전달됩니다.
     - 유효성 검증 로직(`@NotNull` 등)을 포함합니다.
@@ -78,22 +104,22 @@ com.example.project
 
 ### **3. 코드 스타일 및 포맷팅**
 
-#### **3.1. 코드 스타일** 🎨
+#### **3.1. 코드 스타일**
 - IntelliJ Code Style은 **우아한테크코스 스타일 가이드**를 따릅니다.
 
-#### **3.2. 멤버 순서** 🔢
+#### **3.2. 멤버 순서**
 - **접근 제어자**: `static` → `public` → `private` 순으로 작성합니다.
 - `public` 메서드와 관련된 `private` 메서드는 바로 아래에 배치합니다.
 - 여러 곳에서 사용되는 `private` 메서드는 클래스 하단에 모아서 배치합니다.
 
-#### **3.3. 어노테이션 순서** ✨
+#### **3.3. 어노테이션 순서**
 - 핵심 역할 정의 (`@Controller`, `@Service`, `@Entity`)
 - 핵심 기능 설정 (`@Transactional`, `@RequestMapping`)
 - 유효성 검증 (`@Valid`, `@NotNull`)
 - 생성 관련 (`@Builder`, `@AllArgsConstructor`)
 - 문서화/테스트 (`@DisplayName`)
 
-#### **3.4. Lombok 가이드라인** 🍃
+#### **3.4. Lombok 가이드라인**
 - 객체의 무분별한 수정을 방지하기 위해 **`@Setter`와 `@Data` 어노테이션의 사용은 지양**합니다.
 
 ---
