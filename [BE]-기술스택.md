@@ -1,6 +1,6 @@
-# **프로젝트 기술 스택 (Tech Stack)**
+## **🛠️ 프로젝트 기술 스택 (Tech Stack)**
 
-## 🛠️ 기술 스택 한눈에 보기
+### 기술 스택 한눈에 보기
 
 | 구분 | 기술 |
 | :----------: | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -10,9 +10,9 @@
 | **빌드 & 문서화** | <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/gradle/gradle-original-wordmark.svg" alt="Gradle" width="80" height="80"/> &nbsp;&nbsp; <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaVpQzS0VGodq1Iqb9VXLKl0V5I6xbYBy_PQ&s" alt="Swagger" width="70" height="70"/> |
 | **테스트 & 도구** | <img src="https://junit.org/junit5/assets/img/junit5-logo.png" alt="JUnit 5" width="70" height="70"/> &nbsp;&nbsp; <img src="https://avatars.githubusercontent.com/u/18898355?s=200&v=4" alt="AssertJ" width="70" height="70"/> &nbsp;&nbsp; <img src="https://raw.githubusercontent.com/mockito/mockito.github.io/master/img/logo.png" alt="Mockito" width="90" height="70"/> &nbsp;&nbsp; <img src="https://miro.medium.com/v2/resize:fit:400/1*OtFSy3VIdAgM78_CIYZ6Mg.png" alt="Rest Assured" width="70" height="70"/> &nbsp;&nbsp; <img src="https://images.velog.io/images/frankle97/post/c80548f1-d9da-4314-b81a-6b9016bb57d6/lombok.png" alt="Lombok" width="100"/> |
 
-## **1. 언어 및 프레임워크**
+### **1. 언어 및 프레임워크**
 
-### **Java 21 & Spring Boot 3.5.3**
+#### **Java 21 & Spring Boot 3.5.3**
 
 -   **선정 이유:**
     -   백엔드 개발자에게 가장 익숙하며, 현업에서 널리 사용되는 조합입니다.
@@ -25,7 +25,7 @@
     -   **내장 WAS:** Tomcat이 내장되어 있어 빌드 및 배포 과정이 매우 편리합니다.
     -   **라이브러리 자동 관리:** `spring-boot-starter` 의존성을 통해 라이브러리 간 호환성 문제를 자동으로 관리합니다.
 
-### **Spring Data JPA**
+#### **Spring Data JPA**
 
 -   **선정 이유:**
     -   객체 지향 프로그래밍과 관계형 데이터베이스 간의 **패러다임 불일치 문제를 해결**합니다.
@@ -35,15 +35,15 @@
 
 ---
 
-## **2. 데이터베이스**
+### **2. 데이터베이스**
 
-### **운영: MySQL**
+#### **운영: MySQL**
 
 -   **선정 이유:**
     -   팀원 모두에게 익숙하며, 방대한 참고 자료를 통해 문제 해결이 용이합니다.
     -   **안정성, 성능, 커뮤니티 인지도**가 높아 신뢰할 수 있는 RDBMS입니다.
 
-### **개발 및 테스트: H2 Database**
+#### **개발 및 테스트: H2 Database**
 
 -   **선정 이유:**
     -   **In-Memory 데이터베이스**로, 테스트 실행 속도가 매우 빠릅니다.
@@ -52,16 +52,16 @@
 
 ---
 
-## **3. 인프라 및 배포**
+### **3. 인프라 및 배포**
 
-### **인프라 환경: Docker**
+#### **인프라 환경: Docker**
 
 -   **선정 이유:**
     -   `Dockerfile`과 `docker-compose.yml`을 통해 **환경 설정을 코드화하고 문서화**하여 팀원 간 손쉽게 공유할 수 있습니다.
     -   컨테이너 기술을 통해 각 개발자의 로컬 환경 차이로 인한 문제를 원천적으로 방지합니다.
     -   서버 확장, 로드 밸런싱 등 향후 서비스 **확장성을 고려할 때 유리**합니다.
 
-### **CI/CD: GitHub Actions**
+#### **CI/CD: GitHub Actions**
 
 -   **기존 방식(스크립트 배포)과의 비교:**
 
@@ -77,27 +77,27 @@
 
 ---
 
-## **4. 개발 도구 및 라이브러리**
+### **4. 개발 도구 및 라이브러리**
 
-### **API 문서화: Swagger**
+#### **API 문서화: Swagger**
 
 -   **선정 이유:**
     -   클라이언트 개발자에게 가장 친숙하고 널리 사용되는 API 문서화 도구입니다.
     -   **문서 내에서 API 요청을 직접 테스트**할 수 있어 개발 및 소통 효율을 높입니다.
     -   어노테이션 기반으로 코드에 문서를 통합하여 관리가 비교적 간단합니다.
 
-### **빌드 도구: Gradle**
+#### **빌드 도구: Gradle**
 
 -   **선정 이유:**
     -   **빠른 빌드 속도:** 증분 빌드(Incremental Build) 및 빌드 캐시를 통해 Maven 대비 빌드 속도가 빠릅니다.
     -   **간결한 표현:** XML 기반의 Maven에 비해, Groovy 스크립트를 사용하여 빌드 구성을 더 간결하고 가독성 높게 작성할 수 있습니다.
 
-### **편의성: Lombok**
+#### **편의성: Lombok**
 
 -   **선정 이유:**
     -   `@Getter`, `@Setter`, `@Builder` 등의 어노테이션을 통해 **보일러플레이트 코드를 획기적으로 제거**하여 코드의 가독성과 유지보수성을 향상시킵니다.
 
-### **테스트 도구**
+#### **테스트 도구**
 
 -   **JUnit 5**: `@BeforeEach`, `@DisplayName` 등 유연하고 강력한 기능을 통해 테스트 코드의 기본 구조를 잡기 위해 사용합니다.
 -   **AssertJ**: 메서드 체이닝 기반의 **가독성 높고 유창한(fluent) 단언문**을 작성하기 위해 사용합니다.
