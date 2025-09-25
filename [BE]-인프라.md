@@ -1,2 +1,2 @@
 #인프라
-<img width="1600" height="900" alt="Moment backend2" src="https://github.com/user-attachments/assets/ac4f4f7d-28ad-4e99-8810-e4f73483287f" />
+<img width="1280" height="720" alt="Moment backend2" src="https://github.com/user-attachments/assets/ac4f4f7d-28ad-4e99-8810-e4f73483287f" />
